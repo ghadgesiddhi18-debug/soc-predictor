@@ -126,3 +126,9 @@ if st.button("⚡ Predict SOC"):
   </div>
 </div>
 """, unsafe_allow_html=True)
+st.markdown("""
+<hr>
+<p style="text-align:center; color:gray; font-size:14px;">
+Created by <b>Siddhi Ghadge</b> 🌱
+</p>
+""", unsafe_allow_html=True)
